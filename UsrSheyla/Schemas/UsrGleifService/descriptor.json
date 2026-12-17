@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "54882afe-0d21-48e7-8ba4-fbf83377dd17",
+    "Name": "UsrGleifService",
+    "ModifiedOnUtc": "\/Date(1796476353000)\/",
+    "ManagerName": "ServiceSchemaManager",
+    "Caption": "GLEIF service",
+    "DependsOn": []
+  }
+}

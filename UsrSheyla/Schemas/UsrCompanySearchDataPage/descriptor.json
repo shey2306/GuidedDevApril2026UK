@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "59a92bc0-7018-422e-b19e-e4b207544b49",
+    "Name": "UsrCompanySearchDataPage",
+    "ModifiedOnUtc": "\/Date(1796525302000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Company search data page"
+  }
+}

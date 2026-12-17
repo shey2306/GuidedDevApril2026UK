@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "1566dfdb-ada5-46cb-98b2-1fdbe7e4a644",
+    "Name": "UsrAutoAddYachtRentalsProcess",
+    "ModifiedOnUtc": "\/Date(1796231435000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Auto add yacht rentals process",
+    "DependsOn": []
+  }
+}

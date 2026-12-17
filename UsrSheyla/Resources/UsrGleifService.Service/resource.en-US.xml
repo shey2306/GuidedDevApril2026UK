@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="GLEIF service" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Caption" Value="SearchCompanies" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Request.Parameters.UsrCompanyName.Caption" Value="Company name" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Request.Parameters.UsrCountryCode.Caption" Value="Country code" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Request.Parameters.UsrPageSize.Caption" Value="Page size" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.Caption" Value="Data" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.ItemProperties.UsrERAs.Caption" Value="Attributes Entity RegisteredAs" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.ItemProperties.UsrLACity.Caption" Value="Attributes Entity LegalAddress City" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.ItemProperties.UsrLACountry.Caption" Value="Attributes Entity LegalAddress Country" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.ItemProperties.UsrLAPCode.Caption" Value="Attributes Entity LegalAddress PostalCode" />
+			<Item Name="ServiceMethods.UsrSearchCompanies.Response.Parameters.UsrData.ItemProperties.UsrLNName.Caption" Value="Attributes Entity LegalName Name" />
+		</Items>
+	</Group>
+</Resources>

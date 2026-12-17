@@ -10,6 +10,8 @@
 			<Item Name="LocalizableStrings.addRecord_q18908k_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_sygjx2i_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_w9mo8io_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.Button_h5fkewg_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.CalcAvgTicketMenuItem_caption.Value" Value="Run average ticket price process" />
 			<Item Name="LocalizableStrings.CategoriesMultiSelect_label.Value" Value="Categories" />
 			<Item Name="LocalizableStrings.ExpansionPanel_d3bdzfq_title.Value" Value="Yacht rental" />
 			<Item Name="LocalizableStrings.GridDetailAddBtn_97gkgg9_caption.Value" Value="New" />
@@ -22,6 +24,7 @@
 			<Item Name="LocalizableStrings.PassengersCountCannotBeLess.Value" Value="Passengers count cannot be less than 2." />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price cannot be less than 150 EUR" />
 			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me!" />
+			<Item Name="LocalizableStrings.RunMaxPriceServiceMenuItem_caption.Value" Value="Run max price web service" />
 		</Items>
 	</Group>
 </Resources>

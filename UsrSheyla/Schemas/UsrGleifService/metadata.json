@@ -1,0 +1,155 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ServiceSchemaManager",
+      "UId": "54882afe-0d21-48e7-8ba4-fbf83377dd17",
+      "A2": "UsrGleifService",
+      "A5": "3eb3d14f-f2de-464a-967a-222fa3fd6456",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "9a5be6d6-b913-4a5d-87c4-2663f3a26d46",
+      "B8": "8.3.0.3074",
+      "IQ1": "https://api.gleif.org",
+      "IQ2": 1,
+      "IQ7": [],
+      "IQ4": [
+        {
+          "UId": "a15f4b09-a060-45dd-90d4-a5a582e38301",
+          "A2": "UsrSearchCompanies",
+          "A3": "54882afe-0d21-48e7-8ba4-fbf83377dd17",
+          "A4": "54882afe-0d21-48e7-8ba4-fbf83377dd17",
+          "IR3": 5000,
+          "IR5": "null",
+          "IR1": {
+            "IW2": 1,
+            "IW1": [
+              {
+                "UId": "23d477ff-f4bd-4c66-ad57-273f4135b989",
+                "A2": "UsrCompanyName",
+                "IU1": "filter[entity.legalName]",
+                "IU2": "Text",
+                "IU7": true,
+                "IU8": "item",
+                "IU4": 3,
+                "IU5": {
+                  "IV1": "null",
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "91f67e7c-6c15-48e4-883d-5bad43e3a0fb",
+                "A2": "UsrCountryCode",
+                "IU1": "filter[entity.legalAddress.country]",
+                "IU2": "Text",
+                "IU7": true,
+                "IU8": "item",
+                "IU4": 3,
+                "IU5": {
+                  "IV1": "null",
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "b08bb0de-3366-4ad1-9bea-847749b06914",
+                "A2": "UsrPageSize",
+                "IU1": "page[size]",
+                "IU2": "Text",
+                "IU8": "item",
+                "IU4": 3,
+                "IU5": {
+                  "IV1": "10",
+                  "IV2": 1
+                },
+                "IU6": []
+              }
+            ],
+            "IT2": 1,
+            "IT1": "/api/v1/lei-records"
+          },
+          "IR2": {
+            "IW2": 1,
+            "IW1": [
+              {
+                "UId": "38f3995e-cc82-4422-bf7c-445c9dc5b923",
+                "A2": "UsrData",
+                "IU1": "$.data",
+                "IU2": "Object",
+                "IU3": true,
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "null"
+                },
+                "IU6": [
+                  {
+                    "UId": "1ce6bb42-b7fc-4670-bb72-255798165722",
+                    "A2": "UsrLNName",
+                    "IU1": "attributes.entity.legalName.name",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "78c36fb3-d741-43cf-8c3b-c472d0009507",
+                    "A2": "UsrLACity",
+                    "IU1": "attributes.entity.legalAddress.city",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "6ccdf0f0-6fa6-4b44-920f-28f20730078d",
+                    "A2": "UsrLACountry",
+                    "IU1": "attributes.entity.legalAddress.country",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "976fe7e4-e61f-4a8c-aaa1-3be8b55635d9",
+                    "A2": "UsrLAPCode",
+                    "IU1": "attributes.entity.legalAddress.postalCode",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "380214bb-bb5d-46b5-99e0-99b7b85b82ac",
+                    "A2": "UsrERAs",
+                    "IU1": "attributes.entity.registeredAs",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

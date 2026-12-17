@@ -1,0 +1,24 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "c15ae2d6-692a-4eda-9ee5-9e988be3a617",
+      "A2": "UsrYachtEvents",
+      "A5": "3eb3d14f-f2de-464a-967a-222fa3fd6456",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "418bc760-379c-d33e-f0b8-83aba63bdf38",
+          "A2": "ValueIsTooBig",
+          "A3": "c15ae2d6-692a-4eda-9ee5-9e988be3a617",
+          "A4": "c15ae2d6-692a-4eda-9ee5-9e988be3a617",
+          "A5": "3eb3d14f-f2de-464a-967a-222fa3fd6456"
+        }
+      ],
+      "B3": [],
+      "B6": "9a5be6d6-b913-4a5d-87c4-2663f3a26d46",
+      "B8": "8.3.0.3074",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

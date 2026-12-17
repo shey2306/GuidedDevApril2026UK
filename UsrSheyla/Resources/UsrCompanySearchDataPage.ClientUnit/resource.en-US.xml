@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Company search data page" />
+			<Item Name="LocalizableStrings.PageTitle_caption.Value" Value="Search company:" />
+			<Item Name="LocalizableStrings.SaveButton_caption.Value" Value="Search" />
+			<Item Name="Parameters.2803b009-5b73-5f49-dccf-3158b21a0629.Caption" Value="Country code (2 letters) " />
+			<Item Name="Parameters.96b6f27a-a9a8-bd6b-2f60-ee9e7c3c447b.Caption" Value="Company name" />
+		</Items>
+	</Group>
+</Resources>
